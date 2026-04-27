@@ -1,0 +1,8 @@
+services:
+  portfolio:
+    build: .
+    image: bruno-portfolio:latest
+    container_name: bruno-portfolio
+    ports:
+      - "8090:80"
+    restart: unless-stopped
